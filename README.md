@@ -164,16 +164,6 @@ See `scripts/run_debug.sh` for the command used during development.
 - Comparing training behavior against a CLIP-style baseline.
 - Writing a research report with mathematical formulation and experimental analysis.
 
-## Limitations and Future Work
-
-This project focused mainly on training dynamics and loss behavior. Strong next steps would be:
-
-- visualize learned patch-token alignments as heatmaps,
-- evaluate downstream image-text retrieval performance,
-- evaluate zero-shot classification performance,
-- analyze high-loss samples and noisy examples,
-- compare different patch-token selection strategies,
-- tune batch size, learning rate, and token-window hyperparameters.
 
 ## Acknowledgements
 
