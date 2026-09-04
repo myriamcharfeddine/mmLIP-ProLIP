@@ -86,20 +86,6 @@ The final objective is the average of both cross-entropy losses:
 ```text
 L_mmLIP = 0.5 * (L_i2t + L_t2i)
 ```
-
-## Experimental Findings
-
-The experiments in the report show that mmLIP training was stable and learned meaningful local alignments.
-
-Key observations:
-
-- The training loss dropped from an initial baseline near `log(batch_size)` to below `1`.
-- The average loss decreased from about `1.74` at epoch 0 to about `0.25` by epoch 2.
-- The selected patch and token indices covered diverse positions instead of collapsing to the same patch or end-of-text token.
-- Compared with a CLIP-style baseline, mmLIP showed faster early convergence in the training curves.
-
-These results suggest that local patch-token selection can provide a useful training signal for multiplicity-aware image-text learning.
-
 ## Repository Structure
 
 ```text
